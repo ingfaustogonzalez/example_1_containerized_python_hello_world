@@ -65,12 +65,12 @@ Ctrl + C
 
 ## Output 1: Container Console
 
-[Container Console](assets/Screenshot_Output_1_container_console.png)
+![Container Console](assets/Screenshot_Output_1_container_console.png)
 
 ## Output 2: Shared file (log.txt)
 
-[Shared file](assets/Screenshot_Output_2_shared_file.png)
+![Shared file](assets/Screenshot_Output_2_shared_file.png)
 
 ## Output 3:  HTTP response
 
-[HTTP response](assets/Screenshot_Output_3_HTTP_response.png)
+![HTTP response](assets/Screenshot_Output_3_HTTP_response.png)
