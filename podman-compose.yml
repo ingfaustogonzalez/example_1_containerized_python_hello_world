@@ -1,0 +1,12 @@
+version: "3.9"
+
+services:
+  python-app:
+    image: python:3.11-slim
+    container_name: python_demo
+    working_dir: /app
+    volumes:
+      - ./app:/app
+    ports:
+      - "8000:8000"
+    command: python app.py
